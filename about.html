@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<meta name="keywords" content="footer, address, phone, icons" />
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css"/>
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+		<link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css">
+		<link href="http://fonts.googleapis.com/css?family=Cookie" rel="stylesheet" type="text/css">
+		<script src="https://kit.fontawesome.com/64d58efce2.js" crossorigin="anonymous"></script>
+		<title>Mayo Hospital Lahore</title>
+
+<style media="screen" type="text/css">
+
+* {
+box-sizing: border-box;
+}
+header {
+	position: relative;
+	height: 18vh;
+	width: 100%;
+	display: flex;
+	justify-content: center;
+	background-image: url('images/header.png');
+	background-repeat: no-repeat;
+	background-position: top;
+	background-size: 100%;
+	font-size: 38px;
+	color: black;
+}
+header::before {
+	content: "";
+	position: absolute;
+	background-repeat: no-repeat;
+	z-index: 1;
+}
+.textwrap {
+	float: right;
+	margin: 10px;
+}
+.sidebar {
+  margin: 0;
+	padding: 0;
+  width: 200px;
+  background-color: #ffe9ec ;
+	position: absolute;
+  height: 1250px;
+	border: .2px solid maroon;
+}
+.sidebar a {
+  display: block;
+  color: black;
+  padding: 16px;
+	font-weight: bold;
+  text-decoration: none;
+}
+.sidebar a.active{
+  background-color: maroon;
+  color: #fff;
+}
+.sidebar a:hover:not(.active) {
+	background-color: #555;
+	color: #fff;
+}
+div.content {
+	float: right;
+	margin-left: 200px;
+	padding: 1px 16px;
+	height: 1250px;
+	text-align: justify;
+	background-color: #ffe9ec;
+	border-top: 0.2px solid maroon;
+	border-bottom: 0.2px solid maroon;
+	overflow: auto;
+}
+div.content1 {
+
+	height: 250px;
+	text-align: justify;
+	background-color: #ffe9ec;
+	border-top: 0.2px solid maroon;
+	border-bottom: 0.2px solid maroon;
+	overflow: auto;
+
+}
+.content h3 {
+	text-align: center;
+}
+
+td{
+	background-color: #cedff1;
+
+}
+th{
+	background-color: maroon;
+	color: white;
+}
+.grpimg{
+	padding-top: 6px;
+	margin-left: 24%;
+	margin-right: 24%;
+	width: 50%;
+	margin-bottom: 20px;
+}
+.map{
+	margin-top: 6px;
+}
+.list-group-item{
+	background-color: #cedff1;
+}
+@media screen and (max-width: 700px) {
+.sidebar {
+	width: 100%;
+	height: auto;
+	position: relative;
+}
+.sidebar a {float: left;}
+div.content {margin-left: 0;}
+}
+@media screen and (max-width: 400px) {
+.sidebar a {
+	text-align: center;
+	float: none;
+}
+.dropdown{
+	margin-left: 90px;
+}
+
+
+}
+.dropdown {
+  position: relative;
+  display: inline-block;
+  width: 200px;
+}
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: white;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+.dropdown-content a:hover {
+	background-color: #555;
+}
+.dropdown:checked .dropdown-content {
+	display: block;
+}
+.site-footer
+{
+  background-color:#cedff1;
+  padding:45px 0 20px;
+  font-size:15px;
+  line-height:20px;
+  color:#1a1a1a;
+
+
+}
+.site-footer hr
+{
+  border-top-color:#404040;
+  opacity:0.5;
+}
+.site-footer hr.small
+{
+  margin:20px 0;
+}
+.site-footer h6
+{
+  color:maroon;
+  font-size:16px;
+  text-transform:uppercase;
+  margin-top:5px;
+  letter-spacing:2px;
+}
+.site-footer a
+{
+  color:#1a1a1a;
+}
+.site-footer a:hover
+{
+  color:#3366cc;
+  text-decoration:none;
+}
+.footer-links
+{
+  padding-left:0;
+  list-style:none;
+}
+.footer-links li
+{
+  display:block;
+}
+.footer-links a
+{
+  color:#1a1a1a;
+}
+.footer-links a:active,.footer-links a:focus,.footer-links a:hover
+{
+  color:#3366cc;
+  text-decoration:none;
+}
+.footer-links.inline li
+{
+  display:inline-block;
+}
+.site-footer .social-icons
+{
+  text-align:right;
+}
+.site-footer .social-icons a
+{
+  width:40px;
+  height:40px;
+  line-height:40px;
+  margin-left:6px;
+  margin-right:0;
+  border-radius:100%;
+  background-color:#33353d;
+}
+.copyright-text
+{
+  margin:0;
+}
+@media (max-width:991px)
+{
+  .site-footer [class^=col-]
+  {
+    margin-bottom:30px;
+  }
+}
+@media (max-width:767px)
+{
+  .site-footer
+  {
+    padding-bottom:0;
+  }
+  .site-footer .copyright-text,.site-footer .social-icons
+  {
+    text-align:center;
+  }
+}
+.social-icons
+{
+  padding-left:0;
+  margin-bottom:0;
+  list-style:none;
+}
+.social-icons li
+{
+  display:inline-block;
+  margin-bottom:4px;
+}
+.social-icons li.title
+{
+  margin-right:12px;
+  text-transform:uppercase;
+  color:#96a2b2;
+  font-weight:700;
+  font-size:13px;
+}
+.social-icons a{
+  background-color:#eceeef;
+  color:#818a91;
+  font-size:16px;
+  display:inline-block;
+  line-height:44px;
+  width:44px;
+  height:44px;
+  text-align:center;
+  margin-right:8px;
+  border-radius:100%;
+  -webkit-transition:all .2s linear;
+  -o-transition:all .2s linear;
+  transition:all .2s linear;
+}
+.social-icons a:active,.social-icons a:focus,.social-icons a:hover
+{
+  color:#fff;
+  background-color:#29aafe;
+}
+.social-icons.size-sm a
+{
+  line-height:34px;
+  height:34px;
+  width:34px;
+  font-size:14px;
+}
+.social-icons a.facebook:hover
+{
+  background-color:#3b5998;
+}
+.social-icons a.twitter:hover
+{
+  background-color:#00aced;
+}
+.social-icons a.linkedin:hover
+{
+  background-color:#007bb6;
+}
+.social-icons a.youtube:hover
+{
+  background-color:red;
+}
+@media (max-width:767px)
+{
+  .social-icons li.title
+  {
+    display:block;
+    margin-right:0;
+    font-weight:600;
+  }
+}
+.dropbtn {
+  background-color: #ffe9ec;
+  color: #1a1a1a;
+  padding: 16px;
+  font-size: 16px;
+  border-right:0.2px solid maroon;
+  display:block;
+  cursor:pointer;
+	position: relative;
+}
+.dropbtn:hover{
+	background-color: #555;
+	color: #fff;
+}
+.dropcheck {
+    position: absolute;
+    left: -9999px;
+}
+.dropcheck:checked ~ .dropdown-content {
+  display: block;
+}
+.dropcheck:checked + .dropbtn{
+  background-color: maroon;
+	color: #fff;
+}
+</style>
+
+	</head>
+	<body>
+
+		<header>
+			<h2>MAYO HOSPITAL LAHORE</h2>
+		</header>
+<div class="background">
+</div>
+<div class="sidebar">
+<a href="index.html">Home</a>
+<a href="tenders.html">Tenders</a>
+<a href="comingsoon.html">Career</a>
+<a href="comingsoon.html">Contact</a>
+<a href="about.html" class="active">About</a>
+<a href="faqs.html">FAQ's</a>
+<div class="dropdown">
+<input id="dropcheck" class="dropcheck" type="checkbox">
+<label for="dropcheck" class="dropbtn">Departments</label>
+<div class="dropdown-content">
+	<a href="departments/dermatologyunit.html">Dermatology Unit</a>
+	<a href="departments/radiology.html">Radiology</a>
+	<a href="departments/psychiatrysciences.html">Psychiatry and Behavioural Science</a>
+	<a href="departments/anesthesia1.html">Anthesia-1</a>
+	<a href="departments/anesthesia2.html">Anthesia-2</a>
+	<a href="comingsoon.html">Surgical Tower</a>
+	<a href="comingsoon.html">Clock Tower</a>
+	<a href="comingsoon.html">AVH</a>
+	<a href="departments/peads-surgery.html">Peads Surgery</a>
+	<a href="departments/peads-medicine.html">Peads Medicine</a>
+	<a href="departments/thoracic-surgery.html">Thoracic Surgery</a>
+	<a href="comingsoon.html">Eye Unit</a>
+	<a href="comingsoon.html">ORAL & MAXILLOFACIAL Surgery</a>
+	<a href="departments/tbchest.html">TB Chest</a>
+	</div>
+</div>
+</div>
+		<div class="content">
+			<div>
+			<img class="textwrap" src="images/ceopic_rename.png" alt="CEO Picture">
+			<h3>Profressor Assad Aslam</h3>
+			<h3>Brief History and Introduction</h3>
+			<p>Mayo Hospital is the oldest and largest hospital of the country, serving the humanity since 1871.
+
+Mayo Hospital was completed in 1870 and it started patient care in 1871. It was named after the Earl of Mayo, the then Viceroy and the Governor General of India.
+
+Encompassing over 54.6 acres of land and the main building with boundary having 11 gates, the hospital is one of the largest hospitals in South East Asia and is a centre of excellence for public benefit. It had bed capacity of 300 beds on the Day of Independence (1947) but now is extended up to 2399 beds. The father of the nation, Quaid-e-Azam Muhammad Ali Jinnah also paid tribute to services rendered by this hospital on his visit to Mayo Hospital dated 19.03.1940.
+
+Mayo Hospital is located in the heart of Lahore City and is surrounded by busy commercial and thickly populated residential areas with famous Anarkali Bazaar, Nila Gumbad, Gawalmandi and the Walled City of Old Lahore around it.
+
+Earlier, after its construction in 1871, the Mayo Hospital was affiliated as a teaching hospital with the King Edward Medical College which came into being in 1860. The hospital was used to be managed by the Medical Superintendent under the administrative control of Government till 1999 when the whole setup was declared as Autonomous Medical Institution and the Mayo Hospital became Allied Hospital of King Edward Medical College. The Principal KEMC and the M.S. Mayo Hospital were placed under the administrative control of a newly created post of Chief Executive. In 2002, the Board of Governors took over the charge of the institution under PMHI Ordinance 2002, according to which the posts of Principal Executive Officer (PEO) / Dean and Deputy Dean were created. In the next year 2003, under another PMHI Ordinance 2003, the Board of Governors was replaced with the Board of Management under which Principal KEMC was declared Head of Institution consisting of KEMC & Mayo Hospital.
+			</p>
+			</div>
+
+	    <table class="styled-table table">
+	    	 <thead>
+        <tr>
+            <th scope="col"><h2 class="text-center" >Old View Of Mayo Hospital </h2></th>
+
+
+        </tr>
+    <tbody>
+        <tr>
+            <td  scope="col"><p>Mayo Hospital is the oldest and largest hospital of the country, serving the humanity since 1871.
+
+             Mayo Hospital was completed in 1870 and it started patient care in 1871. It was named after the Earl of Mayo, the then Viceroy and the Governor General of India. </p>
+		 	<p>Encompassing over 54.6 acres of land and the main building with boundary having 11 gates, the hospital is one of the largest hospitals in South East Asia and is a centre of excellence for public benefit. </p>
+</td>
+        </tr>
+</tbody>
+</table>
+      <img src="images/mayo-old.jpg" class=grpimg alt="">
+	<div class="content1">
+ 	<div>
+	    <div class="col-xs-12 col-sm-12 col-md-12">
+  <h2 class="text-center" >Extra Information</h2>
+
+  <div>
+      <ul class="list-group">
+    <li class="list-group-item list-group-item-dark"><a   href="#" data-toggle="modal" data-target="#policy">HOSPITAL POLICY</a></li>
+    <li class="list-group-item list-group-item-light"><a   href="#" data-toggle="modal" data-target="#facilities">FACILITIES AVAILABLE IN MAYO HOSPITAL</a></li>
+    <li class="list-group-item list-group-item-light"><a   href="#" data-toggle="modal" data-target="#">THE NUMBER OF PATIENTS AND THE SERVICES PERFORMED IN THE YEAR 2020</a></li>
+     <li class="list-group-item list-group-item-light"><a   href="#" data-toggle="modal" data-target="#achievements">ACHIEVEMENTS TO BE RECKONED WITH</a></li>
+
+
+ <div class="d-flex justify-content-center border border-light p-5">
+
+    </div>
+</ul>
+  </div>
+</div>
+		</div>
+	</div>
+		</div>
+<div class="modal fade" id="listofms" tabindex="-1" role="dialog" aria-labelledby="exampleModalLongTitle" aria-hidden="true">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLongTitle">LIST OF MEDICAL SUPERINTEDENTS MAYO HOSPITAL LAHORE SINCE 1947</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+            <table width="100%" border="1" cellpadding="3" cellspacing="0" bordercolor="#CCCCCC">
+          <tr>
+            <td width="8%" height="2" rowspan="2"><div align="center"><strong>Sr.No.</strong></div></td>
+            <td width="60%" height="2" rowspan="2"><strong>Name of Medical Superintendent</strong></td>
+            <td height="2" colspan="2" align="center"><div align="center"><strong>Period</strong></div></td>
+          </tr>
+          <tr>
+            <td width="16%" height="2"><div align="center"><strong>From</strong></div></td>
+            <td width="16%" height="2"><div align="center"><strong>To</strong></div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">1.</div></td>
+            <td height="2">PROF.  SHUJAT ALI</td>
+            <td height="2"><div align="center">14.08.1947</div></td>
+            <td height="2"><div align="center">17.10.1947</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">2.</div></td>
+            <td height="2">PROF.  M.A.H.SIDDIQUI</td>
+            <td height="2"><div align="center">18.10.1947</div></td>
+            <td height="2"><div align="center">03.08.1953</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">3.</div></td>
+            <td height="2">DR.  M.A. GHAFFAR</td>
+            <td height="2"><div align="center">04.08.1953</div></td>
+            <td height="2"><div align="center">14.04.1955</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">4.</div></td>
+            <td height="2">PROF.  AMIR-UD-DIN</td>
+            <td height="2"><div align="center">15.04.1955</div></td>
+            <td height="2"><div align="center">04.03.1959</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">5.</div></td>
+            <td height="2">LT.COL.RAFIQUE  A. KHAN</td>
+            <td height="2"><div align="center">05.03.1959</div></td>
+            <td height="2"><div align="center">25.05.1960</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">6.</div></td>
+            <td height="2">LT.COL.NAWAB  KHAN</td>
+            <td height="2"><div align="center">26.05.1960</div></td>
+            <td height="2"><div align="center">28.06.1962</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">7.</div></td>
+            <td height="2">PROF.  RIAZ A. QADEER</td>
+            <td height="2"><div align="center">29.06.1962</div></td>
+            <td height="2"><div align="center">31.07.1965</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">8.</div></td>
+            <td height="2">PROF.  A. HAMID SHEIKH</td>
+            <td height="2"><div align="center">01.08.1965</div></td>
+            <td height="2"><div align="center">11.08.1966</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">9.</div></td>
+            <td height="2">PROF.  S.A. SHEIKH</td>
+            <td height="2"><div align="center">12.08.1966</div></td>
+            <td height="2"><div align="center">14.11.1969</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">10.</div></td>
+            <td height="2">LT.  COL. K.A. RASHID</td>
+            <td height="2"><div align="center">15.11.1969</div></td>
+            <td height="2"><div align="center">03.04.1973</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">11.</div></td>
+            <td height="2">PROF.  S.A.SHEIKH</td>
+            <td height="2"><div align="center">04.04.1973</div></td>
+            <td height="2"><div align="center">06.04.1973</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">12.</div></td>
+            <td height="2">DR.M.IJAZ-UD-HASSAN</td>
+            <td height="2"><div align="center">07.04.1973</div></td>
+            <td height="2"><div align="center">10.05.1973</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">13.</div></td>
+            <td height="2">DR.G.N.BAJWA  S.J.</td>
+            <td height="2"><div align="center">10.05.1973</div></td>
+            <td height="2"><div align="center">20.06.1974</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">14.</div></td>
+            <td height="2">PROF.  M.RASHID CH.</td>
+            <td height="2"><div align="center">20.06.1974</div></td>
+            <td height="2"><div align="center">10.07.1975</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">15.</div></td>
+            <td height="2">DR.  MAJ. M.MAQSOOD FAROOQI</td>
+            <td height="2"><div align="center">10.07.1975</div></td>
+            <td height="2"><div align="center">21.08.1976</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">16.</div></td>
+            <td height="2">PROF.  ABDUL HAMEED KHAN</td>
+            <td height="2"><div align="center">21.08.1976</div></td>
+            <td height="2"><div align="center">27.10.1976</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">17.</div></td>
+            <td height="2">DR.  M. B. KHAWAJA</td>
+            <td height="2"><div align="center">28.10.1976</div></td>
+            <td height="2"><div align="center">18.03.1978</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">18.</div></td>
+            <td height="2">PROF.  H. H. MIRZA</td>
+            <td height="2"><div align="center">18.03.1978</div></td>
+            <td height="2"><div align="center">20.12.1980</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">19.</div></td>
+            <td height="2">PROF.M.ALAMGIR  KHAN</td>
+            <td height="2"><div align="center">20.12.1980</div></td>
+            <td height="2"><div align="center">14.02.1981</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">20.</div></td>
+            <td height="2">DR.  BADAR-UD-DIN</td>
+            <td height="2"><div align="center">14.02.1981</div></td>
+            <td height="2"><div align="center">05.06.1982</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">21.</div></td>
+            <td height="2">PROF.  S.A. R. GARDEZI</td>
+            <td height="2"><div align="center">06.06.1982</div></td>
+            <td height="2"><div align="center">15.08.1983</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">22.</div></td>
+            <td height="2">PROF.  SYED ZAFAR HAIDER</td>
+            <td height="2"><div align="center">20.08.1983</div></td>
+            <td height="2"><div align="center">19.06.1984</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">23.</div></td>
+            <td height="2">DR.  M. IJAZ-UL-HASSAN</td>
+            <td height="2"><div align="center">19.11.1984</div></td>
+            <td height="2"><div align="center">PASC</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">24.</div></td>
+            <td height="2">PROF.  ASDULLAH LONE (ACTING)</td>
+            <td height="2"><div align="center">19.11.1984</div></td>
+            <td height="2"><div align="center">13.04.1985</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">25.</div></td>
+            <td height="2">DR.  M. IJAZ-UL-HASSAN</td>
+            <td height="2"><div align="center">13.04.1985</div></td>
+            <td height="2"><div align="center">13.01.1990</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">26.</div></td>
+            <td height="2">DR.  KHALID JAVED (ACTING)</td>
+            <td height="2"><div align="center">31.01.1990</div></td>
+            <td height="2"><div align="center">07.03.1990</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">27.</div></td>
+            <td height="2">DR.  RIAZ MUSTAFA SYED</td>
+            <td height="2"><div align="center">08.03.1990</div></td>
+            <td height="2"><div align="center">18.05.1992</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">28.</div></td>
+            <td height="2">PROF.  M. MUNIR-UL-HAQ</td>
+            <td height="2"><div align="center">18.05.1992</div></td>
+            <td height="2"><div align="center">12.09.1994</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">29.</div></td>
+            <td height="2">DR.  KHALID SAIF ULLAH (ACTING)</td>
+            <td height="2"><div align="center">13.09.1994</div></td>
+            <td height="2"><div align="center">27.02.1995</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">30.</div></td>
+            <td height="2">DR.  HABIB ULLAH</td>
+            <td height="2"><div align="center">27.02.1995</div></td>
+            <td height="2"><div align="center">27.06.1995</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">31.</div></td>
+            <td height="2">DR.  KHURSHID AHMED KHAN</td>
+            <td height="2"><div align="center">28.06.1995</div></td>
+            <td height="2"><div align="center">28.12.1999</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">32.</div></td>
+            <td height="2">DR.  ZAHID PERVAIZ</td>
+            <td height="2"><div align="center">29.12.1999</div></td>
+            <td height="2"><div align="center">31.08.2001</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">33.</div></td>
+            <td height="2">DR.  ABDUL HAMEED RANA</td>
+            <td height="2"><div align="center">01.09.2001</div></td>
+            <td height="2"><div align="center">02.08.2002</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">34.</div></td>
+            <td height="2">DR.  FAZAL MAHMOOD KHAN</td>
+            <td height="2"><div align="center">02.08.2002</div></td>
+            <td height="2"><div align="center">16.01.2003</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">35.</div></td>
+            <td height="2">DR.  ABDUL HAMEED RANA</td>
+            <td height="2"><div align="center">07.01.2003</div></td>
+            <td height="2"><div align="center">07.04.2003</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">36.</div></td>
+            <td height="2">DR.  FAYYAZ AHMED RANJHA</td>
+            <td height="2"><div align="center">07.04.2003</div></td>
+            <td height="2"><div align="center">22.05.2008</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">37.</div></td>
+            <td height="2">DR  . EHSAN ELAHI (ACTING)</td>
+            <td height="2"><div align="center">23.05.2008</div></td>
+            <td height="2"><div align="center">28.05.2008</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">38.</div></td>
+            <td height="2">DR.  ABDUL BASIT (ACTING)</td>
+            <td height="2"><div align="center">29.05.2008</div></td>
+            <td height="2"><div align="center">23.06.2008</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">39.</div></td>
+            <td height="2">DR.  ZAFAR IKRAM</td>
+            <td height="2"><div align="center">23.06.2008</div></td>
+            <td height="2"><div align="center">28.01.2009</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">40.</div></td>
+            <td height="2">DR.  ZAHID PERVAIZ</td>
+            <td height="2"><div align="center">28.01.2009</div></td>
+            <td height="2"><div align="center">08.11.2013</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">41.</div></td>
+            <td height="2">DR. ABDUL MAJEED AKHTAR</td>
+            <td height="2"><div align="center">08.11.2013</div></td>
+            <td height="2"><div align="center">31.01.2014</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">42.</div></td>
+            <td height="2">DR. AMJAD SHAHZAD </td>
+            <td height="2"><div align="center">01.02.2014</div></td>
+            <td height="2"><div align="center">19.12.2016</div></td>
+          </tr>
+          <tr>
+            <td height="2"><div align="center">43.</div></td>
+            <td height="2">DR. TAHIR KHALIL</td>
+            <td height="2"><div align="center">20.12.2016</div></td>
+            <td height="2"><div align="center">To  Date</div></td>
+          </tr>
+        </table>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="policy" tabindex="-1" role="dialog" aria-labelledby="exampleModalLongTitle" aria-hidden="true">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLongTitle">LIST OF MEDICAL SUPERINTEDENTS MAYO HOSPITAL LAHORE SINCE 1947</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+             <p>It is based on:</p>
+        <ul>
+          <li>Effective implementation of Government commitment for the provision of free treatment to all patients.</li>
+          <li>Inculcating Sense of Social Security through the Availability of 100% Commodities to 100% Patients round the clock.</li>
+          <li>Public Satisfaction.</li>
+        </ul>
+        <p><strong>CONSENSUS FORMULARY</strong></p>
+        <p>After detailed discussion by the members of a Special Committee constituted for the above purpose, a   Consensus, on the medicines / surgical items to be used in the hospital, was reached and only these drugs are used in the hospital with optimum efficacy, to avoid fancy drugs on private prescriptions. This is for the poor patient benefit.</p>
+        <p><strong>CLIENT SATISFACTION RATIO (CSR)</strong></p>
+        <p>Measures for the achievement of CSR:</p>
+        <ol>
+          <li>Audiovisual Communication to attendants</li>
+          <li>Behavioral change for the betterment of humanity, i.e. a new culture introduced, the patients and the attendants have been declared the guests of the hospital</li>
+          <li>Clinical / Surgical Audit on the feedback of all the cases admitted or entertained in Mayo Hospital to ensure that no patient is left unattended or at the mercy of indifferent, unprofessional or casual attitude</li>
+        </ol>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="modal fade" id="facilities" tabindex="-1" role="dialog" aria-labelledby="exampleModalLongTitle" aria-hidden="true">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLongTitle">FACILITIES AVAILABLE IN MAYO HOSPITAL</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+              <p  class="inner-headings"><strong>FACILITIES AVAILABLE IN MAYO HOSPITAL</strong></p>
+
+        <ol>
+          <li>Central ICU with Central Oxygen (O2) & Suction System</li>
+          <li>Standard CCU Facilities</li>
+          <li>Angiography, Angioplasty, Cardiac Bypass, Heart Valves Replacement and all sorts of Cardiac Operations and procedures</li>
+          <li>Radio Isotope Cardiology / Echocardiography / ETT</li>
+          <li>Spiral CT, Color Doppler and Ultrasonography on latest machines</li>
+          <li>Renal Transplantation and Renal Haemodialysis</li>
+          <li>All Dermatological Procedures</li>
+          <li>Radiotherapy on latest machines</li>
+          <li>Latest Physiotherapy Equipment, Rehabilitation Center and Orthopaedic Workshop</li>
+          <li>EMG, EEG and all kind of sophisticated Neuro-surgical operations</li>
+          <li>Operations of Plastic Surgery and cosmetology</li>
+          <li>Operations of Maxillofacial, Jaw and Dental Surgery</li>
+          <li>All kinds of Orthopaedic Operations under competent consultants</li>
+          <li>All kind of Eye and ENT Operations</li>
+          <li>Surgical Operations of all kind for neonates, children, young and old patients</li>
+          <li>Radio Isotope Thyroid, Liver, Bone, Brain and other organs scanning, Hormonal Assays and Viral Markings are being done in CENUM.</li>
+        </ol>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+<!--Facili-->
+<!--achievements-->
+<div class="modal fade" id="achievements" tabindex="-1" role="dialog" aria-labelledby="exampleModalLongTitle" aria-hidden="true">
+  <div class="modal-dialog" role="document">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLongTitle">Achievemnets</h5>
+        <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+          <span aria-hidden="true">&times;</span>
+        </button>
+      </div>
+      <div class="modal-body">
+
+        <p><strong>Free Food Programme</strong></p>
+        <ul>
+          <li>Free Food for all the admitted patients three times a day is an unprecedented goal. The hospital has been able to successfully manage the continuity of the above programme for the last many years and hopefully would be able to continue it for indefinite period of time for the benefit of the patients.</li>
+          <li>Purely on Self Help Basis from the philanthropists. </li>
+          <li>An extra ordinary transparent system maintained.</li>
+          <li>Rs. 10 million are available with the Patient Welfare Association to ensure the continuity of the programme for subsequent periods.</li>
+          <li>The monthly cost is approximately Rs. 20,000,00/- (2 Million).</li>
+        </ul>
+        <p><strong>TELEMEDICINE </strong></p>
+        <ul>
+          <li>Telemedicine is the most needed advantage of Networking / Information Technology which is sought to deliver specialized advice to the patients living at far flung remote areas who find themselves at the mercy of quackery or suffer from lack of adequate medical services.</li>
+          <li>In the past, the Department of Telemedicine remained ignored.</li>
+          <li>The present administration revitalized the department. </li>
+          <li>The patients from remote districts of RAJANPUR, D.G KHAN, GUJRAT, GHAMBAT, KHUSHAB and JHANG are greatly benefiting.</li>
+          <li>An honor for Mayo Hospital, landmark of more than 20,000 patients’ consultations crossed.</li>
+          <li>The dream of the Chief Minister Punjab has come true through the provision of health care expertise to the poor masses, who are unable to reach big cities because of lacking financial resources.</li>
+        </ul>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+	    <footer class="site-footer">
+	      <div class="container">
+	        <div class="row">
+						<div class="col-xs-6 col-md-3">
+						<h6>Our Services</h6>
+						<ul class="footer-links">
+						<li><a href="comingsoon.html">X-RAYs</a></li>
+						<li><a href="comingsoon.html">CT Scam</a></li>
+          	<li><a href="comingsoon.html">MRI</a></li>
+						<li><a href="comingsoon.html">Hepatitas Treatment</a></li>
+						<li><a href="comingsoon.html">Emergency 24/7</a></li>
+						<li><a href="comingsoon.html">Operation Theater</a></li>
+						</ul>
+						</div>
+
+	          <div class="col-xs-6 col-md-3">
+	            <h6>Important Links</h6>
+	            <ul class="footer-links">
+	              <li><a href="comingsoon.html">Privacy Policy</a></li>
+	              <li><a href="https://youtu.be/GMGMVA_JOiU">YouTube Channel Link</a></li>
+	              <li><a href="comingsoon.html">Blog Article</a></li>
+	              <li><a href="comingsoon.html">Social Media</a></li>
+	          	</div>
+
+						<div class="col-xs-6 col-md-3">
+							<h6>Contact US</h6>
+							<ul class="footer-links">
+								<li>+(92)42 99211127</li>
+								<li>mayohospitalwebsite@gmail.com</li>
+							</ul>
+						</div>
+						<div class="col-xs-6 col-md-3">
+						<h6>Our Map</h6>
+						<ul class="footer-links">
+						<li><iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d6798.539635077298!2d74.31428700000001!3d31.571647999999996!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x2a62621a26352d43!2sMayo%20Hospital!5e0!3m2!1sen!2sus!4v1611670535987!5m2!1sen!2sus" width="200" height="200" frameborder="0" style="border:0;" allowfullscreen="" aria-hidden="false" tabindex="0"></iframe></li>
+						</ul>
+						</div>
+	        </div>
+	        <hr>
+	      </div>
+	      <div class="container">
+	        <div class="row">
+	          <div class="col-md-8 col-sm-6 col-xs-12">
+	            <p class="copyright-text">Copyright &copy; 2021 All Rights Reserved by
+	         <a href="https://youtu.be/GMGMVA_JOiU">Akashi</a>.
+	            </p>
+	          </div>
+
+	          <div class="col-md-4 col-sm-6 col-xs-12">
+	            <ul class="social-icons">
+	              <li><a class="facebook" href="#"><i class="fa fa-facebook"></i></a></li>
+	              <li><a class="twitter" href="#"><i class="fa fa-twitter"></i></a></li>
+	              <li><a class="youtube" href="#"><i class="fa fa-youtube"></i></a></li>
+	              <li><a class="linkedin" href="#"><i class="fa fa-linkedin"></i></a></li>
+	            </ul>
+	          </div>
+	        </div>
+	      </div>
+	</footer>
+	</body>
+</html>
