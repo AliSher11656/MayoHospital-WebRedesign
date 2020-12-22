@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<meta name="keywords" content="footer, address, phone, icons" />
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css"/>
+		<script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
+		<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+		<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"/>
+		<link rel="stylesheet" href="http://maxcdn.bootstrapcdn.com/font-awesome/4.2.0/css/font-awesome.min.css">
+		<link href="http://fonts.googleapis.com/css?family=Cookie" rel="stylesheet" type="text/css">
+		<script src="https://kit.fontawesome.com/64d58efce2.js" crossorigin="anonymous"></script>
+		<title>Mayo Hospital Lahore</title>
+
+<style media="screen" type="text/css">
+
+* {
+box-sizing: border-box;
+}
+header {
+	position: relative;
+	height: 18vh;
+	width: 100%;
+	display: flex;
+	justify-content: center;
+	background-image: url('images/header.png');
+	background-repeat: no-repeat;
+	background-position: top;
+	background-size: 100%;
+	font-size: 38px;
+	color: black;
+}
+header::before {
+	content: "";
+	position: absolute;
+	background-repeat: no-repeat;
+	z-index: 1;
+}
+.textwrap {
+	float: right;
+	margin: 10px;
+}
+.sidebar {
+  margin: 0;
+	padding: 0;
+  width: 300px;
+  background-color: #ffe9ec ;
+	position: absolute;
+  height: 630px;
+	border: .2px solid maroon;
+}
+.sidebar a {
+  display: block;
+  color: black;
+  padding: 16px;
+	font-weight: bold;
+  text-decoration: none;
+}
+.sidebar a.active {
+  background-color: maroon;
+  color: #fff;
+}
+.sidebar a:hover:not(.active) {
+	background-color: #555;
+	color: #fff;
+}
+div.content {
+	float: right;
+	margin-left: 300px;
+	padding: 1px 16px;
+	height: 630px;
+	text-align: justify;
+	background-color: #ffe9ec;
+	border-top: 0.2px solid maroon;
+	border-bottom: 0.2px solid maroon;
+	overflow: auto;
+}
+.content h3 {
+	text-align: center;
+}
+@media screen and (max-width: 700px) {
+.sidebar {
+	width: 100%;
+	height: auto;
+	position: relative;
+}
+.sidebar a {float: left;}
+div.content {margin-left: 0;}
+}
+@media screen and (max-width: 400px) {
+.sidebar a {
+	text-align: center;
+	float: none;
+}
+.dropdown{
+	margin-left: 90px;
+}
+}
+.dropdown {
+  position: relative;
+  display: inline-block;
+  width: 200px;
+}
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: white;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+.dropdown-content a:hover {
+	background-color: #ddd;
+}
+.dropdown:checked .dropdown-content {
+	display: block;
+}
+.site-footer
+{
+  background-color:#cedff1;
+  padding:80px 0 20px;
+  font-size:15px;
+  line-height:20px;
+  color:#1a1a1a;
+
+}
+.site-footer hr
+{
+  border-top-color:#404040;
+  opacity:0.5;
+
+}
+.site-footer hr.small
+{
+  margin:2000px 0;
+}
+.site-footer h6
+{
+  color:maroon;
+  font-size:16px;
+  text-transform:uppercase;
+  margin-top:5px;
+  letter-spacing:2px;
+}
+.site-footer a
+{
+  color:#1a1a1a;
+}
+.site-footer a:hover
+{
+  color:#3366cc;
+  text-decoration:none;
+}
+.footer-links
+{
+  padding-left:0;
+  list-style:none;
+}
+.footer-links li
+{
+  display:block;
+}
+.footer-links a
+{
+  color:#1a1a1a;
+}
+.footer-links a:active,.footer-links a:focus,.footer-links a:hover
+{
+  color:#3366cc;
+  text-decoration:none;
+}
+.footer-links.inline li
+{
+  display:inline-block;
+}
+.site-footer .social-icons
+{
+  text-align:right;
+}
+.site-footer .social-icons a
+{
+  width:40px;
+  height:40px;
+  line-height:40px;
+  margin-left:6px;
+  margin-right:0;
+  border-radius:100%;
+  background-color:#33353d;
+}
+.copyright-text
+{
+  margin:0;
+}
+@media (max-width:991px)
+{
+  .site-footer [class^=col-]
+  {
+    margin-bottom:30px;
+  }
+}
+@media (max-width:767px)
+{
+  .site-footer
+  {
+    padding-bottom:0;
+  }
+  .site-footer .copyright-text,.site-footer .social-icons
+  {
+    text-align:center;
+  }
+}
+.social-icons
+{
+  padding-left:0;
+  margin-bottom:0;
+  list-style:none;
+}
+.social-icons li
+{
+  display:inline-block;
+  margin-bottom:4px;
+}
+.social-icons li.title
+{
+  margin-right:12px;
+  text-transform:uppercase;
+  color:#96a2b2;
+  font-weight:700;
+  font-size:13px;
+}
+.social-icons a{
+  background-color:#eceeef;
+  color:#818a91;
+  font-size:16px;
+  display:inline-block;
+  line-height:44px;
+  width:44px;
+  height:44px;
+  text-align:center;
+  margin-right:8px;
+  border-radius:100%;
+  -webkit-transition:all .2s linear;
+  -o-transition:all .2s linear;
+  transition:all .2s linear;
+}
+.social-icons a:active,.social-icons a:focus,.social-icons a:hover
+{
+  color:#fff;
+  background-color:#29aafe;
+}
+.social-icons.size-sm a
+{
+  line-height:34px;
+  height:34px;
+  width:34px;
+  font-size:14px;
+}
+.social-icons a.facebook:hover
+{
+  background-color:#3b5998;
+}
+.social-icons a.twitter:hover
+{
+  background-color:#00aced;
+}
+.social-icons a.linkedin:hover
+{
+  background-color:#007bb6;
+}
+.social-icons a.youtube:hover
+{
+  background-color:red;
+}
+@media (max-width:767px)
+{
+  .social-icons li.title
+  {
+    display:block;
+    margin-right:0;
+    font-weight:600;
+  }
+}
+.dropbtn {
+  background-color: #ffe9ec;
+  color: #1a1a1a;
+  padding: 16px;
+  font-size: 16px;
+  border-right:0.2px solid maroon;
+  display:block;
+  cursor:pointer;
+	position:relative;
+}
+.dropbtn:hover{
+	background-color: #555;
+	color: #fff;
+}
+.dropcheck {
+    position: absolute;
+    left: -9999px;
+}
+.dropcheck:checked ~ .dropdown-content {
+  display: block;
+}
+.dropcheck:checked + .dropbtn{
+  background-color: maroon;
+	color: #fff;
+}
+</style>
+	</head>
+	<body>
+		<header>
+			<h2>Mayo Hospital Lahore</h2>
+		</header>
+		<div class="sidebar">
+  <a href="index.html" class="active">Home</a>
+  <a href="tenders.html">Tenders</a>
+  <a href="comingsoon.html">Career</a>
+  <a href="comingsoon.html">Contact</a>
+  <a href="about.html">About</a>
+	<a href="faqs.html">FAQ's</a>
+	<div class="dropdown">
+	<input id="dropcheck" class="dropcheck" type="checkbox">
+	<label for="dropcheck" class="dropbtn">Departments</label>
+	  <div class="dropdown-content">
+	    <a href="departments/dermatologyunit.html">Dermatology Unit</a>
+			<a href="departments/radiology.html">Radiology</a>
+			<a href="departments/psychiatrysciences.html">Psychiatry and Behavioural Science</a>
+			<a href="departments/anesthesia1.html">Anthesia-1</a>
+			<a href="departments/anesthesia2.html">Anthesia-2</a>
+			<a href="comingsoon.html">Surgical Tower</a>
+			<a href="comingsoon.html">Clock Tower</a>
+			<a href="comingsoon.html">AVH</a>
+			<a href="departments/peads-surgery.html">Peads Surgery</a>
+			<a href="departments/peads-medicine.html">Peads Medicine</a>
+			<a href="departments/thoracic-surgery.html">Thoracic Surgery</a>
+			<a href="comingsoon.html">Eye Unit</a>
+			<a href="comingsoon.html">ORAL & MAXILLOFACIAL Surgery</a>
+			<a href="departments/tbchest.html">TB Chest</a>
+	  	</div>
+		</div>
+	</div>
+		<div class="content">
+			<div>
+			<img class="textwrap" src="images/ceopic_rename.png" alt="CEO Picture">
+			<h3>Profressor Assad Aslam</h3>
+			<h3>Message From the Cheif Executive Officer</h3>
+			<p>It is my privilege and pleasure, as CEO Mayo Hospital Lahore, to welcome you to the official website of Mayo Hospital Lahore. The philosophy of Mayo Hospital Lahore is to implement safe, leading-edge medical care and to develop industrious medical professionals who are motivated by human kindness. To uphold this philosophy, the hospital has set the subsequent targets: to practice holistic medical aid with respect for human dignity; to develop and promote advanced medical care; to foster medical personnel with high ethical standards; and to contribute to the national healthcare and society. Being the leading tertiary care hospital of Pakistan, we are engaged in dispensing medical aid to all and sundry without bias, whilst upholding the continuous development of research and education.</p>
+			<p>Our hospital provides integrated medicine with extensive inter-departmental liaison, where all the staff works towards an equivalent goal of delivering advanced medical treatment without fault. It is a challenge to keep pace with the fast-growing technology and rapid advancement in Health Care. The challenge is well accepted by Mayo Hospital to supply the best health care while keeping in regard the values amongst our committed Medical, Nursing and Paramedical Staff. We drive hard by constantly acquiring newer knowledge and skills, and upgrading ourselves to keep abreast with postmodern technology. We’ll always implement our hospital's philosophy, working closely to supply safe, high-quality medical treatment to everyone who visits. We envisage through continual support of Government the provision of our facilities to each individual of the community without fail.
+			</p>
+			<p>We hope that our website proves helpful to you.</p>
+		</div>
+		</div>
+
+	    <footer class="site-footer">
+	      <div class="container">
+	        <div class="row">
+						<div style="margin-top: 4em;" class="col-xs-6 col-md-3">
+						<h6>Our Services</h6>
+						<ul class="footer-links">
+						<li><a href="comingsoon.html">X-RAYs</a></li>
+						<li><a href="comingsoon.html">CT Scam</a></li>
+          				<li><a href="comingsoon.html">MRI</a></li>
+						<li><a href="comingsoon.html">Hepatitas Treatment</a></li>
+						<li><a href="comingsoon.html">Emergency 24/7</a></li>
+						<li><a href="comingsoon.html">Operation Theater</a></li>
+						</ul>
+						</div>
+
+	          <div style="margin-top: 4em;" class="col-xs-6 col-md-3">
+	            <h6>Important Links</h6>
+	            <ul class="footer-links">
+	              <li><a href="comingsoon.html">Privacy Policy</a></li>
+	              <li><a href="https://youtu.be/GMGMVA_JOiU">YouTube Channel Link</a></li>
+	              <li><a href="comingsoon.html">Blog Article</a></li>
+	              <li><a href="comingsoon.html">Social Media</a></li>
+	          	</div>
+
+						<div style="margin-top: 4em;" class="col-xs-6 col-md-3">
+							<h6>Contact US</h6>
+							<ul class="footer-links">
+								<li>+(92)42 99211127</li>
+								<li>mayohospitalwebsite@gmail.com</li>
+							</ul>
+						</div>
+						<div style="margin-top: 4em;" class="col-xs-6 col-md-3">
+						<h6>Our Map</h6>
+						<ul class="footer-links">
+						<li><iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d6798.539635077298!2d74.31428700000001!3d31.571647999999996!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x2a62621a26352d43!2sMayo%20Hospital!5e0!3m2!1sen!2sus!4v1611670535987!5m2!1sen!2sus" width="200" height="200" frameborder="0" style="border:0;" allowfullscreen="" aria-hidden="false" tabindex="0"></iframe></li>
+						</ul>
+						</div>
+	        </div>
+	        <hr>
+	      </div>
+	      <div class="container">
+	        <div class="row">
+	          <div class="col-md-8 col-sm-6 col-xs-12">
+	            <p class="copyright-text">Copyright &copy; 2021 All Rights Reserved by
+	         <a href="https://youtu.be/GMGMVA_JOiU">Akashi</a>.
+	            </p>
+	          </div>
+
+	          <div class="col-md-4 col-sm-6 col-xs-12">
+	            <ul class="social-icons">
+	              <li><a class="facebook" href="#"><i class="fa fa-facebook"></i></a></li>
+	              <li><a class="twitter" href="#"><i class="fa fa-twitter"></i></a></li>
+	              <li><a class="youtube" href="#"><i class="fa fa-youtube"></i></a></li>
+	              <li><a class="linkedin" href="#"><i class="fa fa-linkedin"></i></a></li>
+	            </ul>
+	          </div>
+	        </div>
+	      </div>
+	</footer>
+	</body>
+</html>
